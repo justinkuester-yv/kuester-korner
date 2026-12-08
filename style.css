@@ -72,7 +72,9 @@ footer{text-align:center;padding:1.5rem 1rem 2rem;font:.8rem/1.6 system-ui,sans-
 footer a{color:var(--glow)}
 
 @media (max-width:820px){
-  .tardis{display:none}
+  main{flex-wrap:wrap;gap:1.2rem 3rem;align-items:flex-end;align-content:center;padding:1.5rem 1rem}
+  .tardis{width:84px;order:1}
+  .card{order:2;flex-basis:100%;padding:2rem 1.2rem}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important}
