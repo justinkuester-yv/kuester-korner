@@ -8,62 +8,6 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <radialGradient id="lampGlow"><stop offset="0" stop-color="#fff8d0" stop-opacity=".95"/><stop offset="1" stop-color="#fff8d0" stop-opacity="0"/></radialGradient>
-    <linearGradient id="blue" x1="0" x2="1"><stop offset="0" stop-color="#00305c"/><stop offset=".5" stop-color="#003b6f"/><stop offset="1" stop-color="#00305c"/></linearGradient>
-    <linearGradient id="pane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe0"/><stop offset="1" stop-color="#d8ecff"/></linearGradient>
-    <g id="door">
-      <rect x="52" y="134" width="58" height="272" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
-      <!-- windowed top panel: 2 columns x 3 rows -->
-      <rect x="56" y="140" width="50" height="76" fill="#eaf4ff" stroke="#00203f" stroke-width="1.5"/>
-      <g fill="url(#pane)">
-        <rect x="59" y="143" width="20.5" height="21"/><rect x="82.5" y="143" width="20.5" height="21"/>
-        <rect x="59" y="167" width="20.5" height="21"/><rect x="82.5" y="167" width="20.5" height="21"/>
-        <rect x="59" y="191" width="20.5" height="22"/><rect x="82.5" y="191" width="20.5" height="22"/>
-      </g>
-      <!-- three solid lower panels -->
-      <g fill="#002b52" stroke="#00203f" stroke-width="1.5">
-        <rect x="57" y="224" width="48" height="56"/><rect x="57" y="286" width="48" height="56"/><rect x="57" y="348" width="48" height="52"/>
-      </g>
-      <g fill="none" stroke="#1f6fb0" stroke-width="1">
-        <rect x="61" y="228" width="40" height="48"/><rect x="61" y="290" width="40" height="48"/><rect x="61" y="352" width="40" height="44"/>
-      </g>
-    </g>
-    <symbol id="tardis" viewBox="0 0 220 440">
-      <!-- lamp -->
-      <circle cx="110" cy="22" r="34" fill="url(#lampGlow)" class="halo"/>
-      <rect x="102" y="2" width="16" height="5" fill="#00203f"/>
-      <rect x="99" y="7" width="22" height="26" rx="2" fill="#fff6c0" stroke="#00203f" stroke-width="2"/>
-      <path d="M110 7v26M99 20h22" stroke="#00203f" stroke-width="1.2"/>
-      <rect x="96" y="33" width="28" height="6" fill="#00203f"/>
-      <!-- roof: upper tier, lower tier -->
-      <polygon points="80,39 140,39 150,64 70,64" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
-      <rect x="66" y="64" width="88" height="6" fill="#00203f"/>
-      <polygon points="56,70 164,70 186,98 34,98" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
-      <rect x="30" y="98" width="160" height="8" fill="#00203f"/>
-      <!-- sign lintel -->
-      <rect x="38" y="106" width="144" height="24" fill="#0a0f1a" stroke="#00203f" stroke-width="2"/>
-      <text x="110" y="123" text-anchor="middle" textLength="130" lengthAdjust="spacingAndGlyphs" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="12">POLICE PUBLIC CALL BOX</text>
-      <rect x="34" y="130" width="152" height="6" fill="#00203f"/>
-      <!-- corner posts -->
-      <rect x="34" y="136" width="16" height="272" fill="url(#blue)" stroke="#00203f" stroke-width="2"/>
-      <rect x="170" y="136" width="16" height="272" fill="url(#blue)" stroke="#00203f" stroke-width="2"/>
-      <!-- doors -->
-      <use href="#door"/>
-      <use href="#door" x="58"/>
-      <rect x="108" y="134" width="4" height="272" fill="#00203f"/>
-      <!-- telephone notice panel (left door) -->
-      <rect x="64" y="233" width="34" height="38" fill="#f4f4ee" stroke="#00203f" stroke-width="1"/>
-      <g stroke="#222" stroke-width="1.6"><path d="M68 240h26M68 246h26M68 252h20M68 258h26M68 264h18"/></g>
-      <!-- lock (right door, left side, between middle panels) -->
-      <circle cx="122" cy="283" r="3" fill="#d9b24a" stroke="#00203f" stroke-width="1"/>
-      <!-- plinth -->
-      <rect x="28" y="408" width="164" height="16" fill="#00203f"/>
-      <rect x="22" y="424" width="176" height="10" fill="#001428"/>
-    </symbol>
-  </defs>
-</svg>
 <div class="vortex" aria-hidden="true"></div>
 <div class="stars" aria-hidden="true"></div>
 
@@ -73,7 +17,43 @@
 </header>
 
 <main>
-  <svg class="tardis tardis-left" viewBox="0 0 220 440" aria-hidden="true"><use href="#tardis"/></svg>
+  <svg class="tardis tardis-left" viewBox="0 0 220 440" width="130" height="260" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true">
+<defs><radialGradient id="glowL"><stop offset="0" stop-color="#fff8d0" stop-opacity=".95"/><stop offset="1" stop-color="#fff8d0" stop-opacity="0"/></radialGradient></defs>
+<circle class="halo" cx="110" cy="22" r="34" fill="url(#glowL)"/>
+<rect x="102" y="2" width="16" height="5" fill="#00203f"/>
+<rect x="99" y="7" width="22" height="26" rx="2" fill="#fff6c0" stroke="#00203f" stroke-width="2"/>
+<path d="M110 7v26M99 20h22" stroke="#00203f" stroke-width="1.2"/>
+<rect x="96" y="33" width="28" height="6" fill="#00203f"/>
+<polygon points="80,39 140,39 150,64 70,64" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="66" y="64" width="88" height="6" fill="#00203f"/>
+<polygon points="56,70 164,70 186,98 34,98" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="30" y="98" width="160" height="8" fill="#00203f"/>
+<rect x="38" y="106" width="144" height="24" fill="#0a0f1a" stroke="#00203f" stroke-width="2"/>
+<text x="110" y="123" text-anchor="middle" textLength="130" lengthAdjust="spacingAndGlyphs" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="12">POLICE PUBLIC CALL BOX</text>
+<rect x="34" y="130" width="152" height="6" fill="#00203f"/>
+<rect x="34" y="136" width="16" height="272" fill="#003468" stroke="#00203f" stroke-width="2"/>
+<rect x="170" y="136" width="16" height="272" fill="#003468" stroke="#00203f" stroke-width="2"/>
+<g transform="translate(0 0)">
+<rect x="52" y="134" width="58" height="272" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="56" y="140" width="50" height="76" fill="#eaf4ff" stroke="#00203f" stroke-width="1.5"/>
+<g fill="#fff4cc"><rect x="59" y="143" width="20.5" height="21"/><rect x="82.5" y="143" width="20.5" height="21"/><rect x="59" y="167" width="20.5" height="21"/><rect x="82.5" y="167" width="20.5" height="21"/><rect x="59" y="191" width="20.5" height="22"/><rect x="82.5" y="191" width="20.5" height="22"/></g>
+<g fill="#002b52" stroke="#00203f" stroke-width="1.5"><rect x="57" y="224" width="48" height="56"/><rect x="57" y="286" width="48" height="56"/><rect x="57" y="348" width="48" height="52"/></g>
+<g fill="none" stroke="#1f6fb0" stroke-width="1"><rect x="61" y="228" width="40" height="48"/><rect x="61" y="290" width="40" height="48"/><rect x="61" y="352" width="40" height="44"/></g>
+</g>
+<g transform="translate(58 0)">
+<rect x="52" y="134" width="58" height="272" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="56" y="140" width="50" height="76" fill="#eaf4ff" stroke="#00203f" stroke-width="1.5"/>
+<g fill="#fff4cc"><rect x="59" y="143" width="20.5" height="21"/><rect x="82.5" y="143" width="20.5" height="21"/><rect x="59" y="167" width="20.5" height="21"/><rect x="82.5" y="167" width="20.5" height="21"/><rect x="59" y="191" width="20.5" height="22"/><rect x="82.5" y="191" width="20.5" height="22"/></g>
+<g fill="#002b52" stroke="#00203f" stroke-width="1.5"><rect x="57" y="224" width="48" height="56"/><rect x="57" y="286" width="48" height="56"/><rect x="57" y="348" width="48" height="52"/></g>
+<g fill="none" stroke="#1f6fb0" stroke-width="1"><rect x="61" y="228" width="40" height="48"/><rect x="61" y="290" width="40" height="48"/><rect x="61" y="352" width="40" height="44"/></g>
+</g>
+<rect x="108" y="134" width="4" height="272" fill="#00203f"/>
+<rect x="64" y="233" width="34" height="38" fill="#f4f4ee" stroke="#00203f" stroke-width="1"/>
+<path d="M68 240h26M68 246h26M68 252h20M68 258h26M68 264h18" stroke="#222" stroke-width="1.6"/>
+<circle cx="122" cy="283" r="3" fill="#d9b24a" stroke="#00203f" stroke-width="1"/>
+<rect x="28" y="408" width="164" height="16" fill="#00203f"/>
+<rect x="22" y="424" width="176" height="10" fill="#001428"/>
+</svg>
 
   <section class="card" aria-live="polite">
     <p class="label"><span class="dot"></span> Verse of the Day</p>
@@ -83,7 +63,43 @@
     <p class="status" id="status" hidden></p>
   </section>
 
-  <svg class="tardis tardis-right" viewBox="0 0 220 440" aria-hidden="true"><use href="#tardis"/></svg>
+  <svg class="tardis tardis-right" viewBox="0 0 220 440" width="130" height="260" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true">
+<defs><radialGradient id="glowR"><stop offset="0" stop-color="#fff8d0" stop-opacity=".95"/><stop offset="1" stop-color="#fff8d0" stop-opacity="0"/></radialGradient></defs>
+<circle class="halo" cx="110" cy="22" r="34" fill="url(#glowR)"/>
+<rect x="102" y="2" width="16" height="5" fill="#00203f"/>
+<rect x="99" y="7" width="22" height="26" rx="2" fill="#fff6c0" stroke="#00203f" stroke-width="2"/>
+<path d="M110 7v26M99 20h22" stroke="#00203f" stroke-width="1.2"/>
+<rect x="96" y="33" width="28" height="6" fill="#00203f"/>
+<polygon points="80,39 140,39 150,64 70,64" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="66" y="64" width="88" height="6" fill="#00203f"/>
+<polygon points="56,70 164,70 186,98 34,98" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="30" y="98" width="160" height="8" fill="#00203f"/>
+<rect x="38" y="106" width="144" height="24" fill="#0a0f1a" stroke="#00203f" stroke-width="2"/>
+<text x="110" y="123" text-anchor="middle" textLength="130" lengthAdjust="spacingAndGlyphs" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="12">POLICE PUBLIC CALL BOX</text>
+<rect x="34" y="130" width="152" height="6" fill="#00203f"/>
+<rect x="34" y="136" width="16" height="272" fill="#003468" stroke="#00203f" stroke-width="2"/>
+<rect x="170" y="136" width="16" height="272" fill="#003468" stroke="#00203f" stroke-width="2"/>
+<g transform="translate(0 0)">
+<rect x="52" y="134" width="58" height="272" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="56" y="140" width="50" height="76" fill="#eaf4ff" stroke="#00203f" stroke-width="1.5"/>
+<g fill="#fff4cc"><rect x="59" y="143" width="20.5" height="21"/><rect x="82.5" y="143" width="20.5" height="21"/><rect x="59" y="167" width="20.5" height="21"/><rect x="82.5" y="167" width="20.5" height="21"/><rect x="59" y="191" width="20.5" height="22"/><rect x="82.5" y="191" width="20.5" height="22"/></g>
+<g fill="#002b52" stroke="#00203f" stroke-width="1.5"><rect x="57" y="224" width="48" height="56"/><rect x="57" y="286" width="48" height="56"/><rect x="57" y="348" width="48" height="52"/></g>
+<g fill="none" stroke="#1f6fb0" stroke-width="1"><rect x="61" y="228" width="40" height="48"/><rect x="61" y="290" width="40" height="48"/><rect x="61" y="352" width="40" height="44"/></g>
+</g>
+<g transform="translate(58 0)">
+<rect x="52" y="134" width="58" height="272" fill="#003b6f" stroke="#00203f" stroke-width="2"/>
+<rect x="56" y="140" width="50" height="76" fill="#eaf4ff" stroke="#00203f" stroke-width="1.5"/>
+<g fill="#fff4cc"><rect x="59" y="143" width="20.5" height="21"/><rect x="82.5" y="143" width="20.5" height="21"/><rect x="59" y="167" width="20.5" height="21"/><rect x="82.5" y="167" width="20.5" height="21"/><rect x="59" y="191" width="20.5" height="22"/><rect x="82.5" y="191" width="20.5" height="22"/></g>
+<g fill="#002b52" stroke="#00203f" stroke-width="1.5"><rect x="57" y="224" width="48" height="56"/><rect x="57" y="286" width="48" height="56"/><rect x="57" y="348" width="48" height="52"/></g>
+<g fill="none" stroke="#1f6fb0" stroke-width="1"><rect x="61" y="228" width="40" height="48"/><rect x="61" y="290" width="40" height="48"/><rect x="61" y="352" width="40" height="44"/></g>
+</g>
+<rect x="108" y="134" width="4" height="272" fill="#00203f"/>
+<rect x="64" y="233" width="34" height="38" fill="#f4f4ee" stroke="#00203f" stroke-width="1"/>
+<path d="M68 240h26M68 246h26M68 252h20M68 258h26M68 264h18" stroke="#222" stroke-width="1.6"/>
+<circle cx="122" cy="283" r="3" fill="#d9b24a" stroke="#00203f" stroke-width="1"/>
+<rect x="28" y="408" width="164" height="16" fill="#00203f"/>
+<rect x="22" y="424" width="176" height="10" fill="#001428"/>
+</svg>
 </main>
 
 <footer>
