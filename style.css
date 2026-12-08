@@ -66,7 +66,7 @@ main{flex:1;display:flex;align-items:center;justify-content:center;gap:2rem;padd
 .tbox{position:relative;flex:none;width:130px;animation:float 6s ease-in-out infinite}
 .tbox::before{content:"";position:absolute;inset:-12% -35%;z-index:0;pointer-events:none;
   background:radial-gradient(closest-side,rgba(0,140,255,.45),rgba(0,140,255,0));}
-.tardis{position:relative;z-index:1;display:block;width:100%;height:auto;overflow:visible}
+.tardis{position:relative;z-index:1;display:block;width:100%;height:auto}
 .tardis-right{animation-delay:-3s}
 .halo{animation:pulse 1.8s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-14px) rotate(1.2deg)}}
